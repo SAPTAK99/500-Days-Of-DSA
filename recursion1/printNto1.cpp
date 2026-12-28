@@ -1,10 +1,13 @@
-#include <iostream>
+#include<iostream>
 using namespace std;
-void print (int n){
-    if(n==0) return;
-    cout<<n<<" ";
-    print(n-1);
+void ntoone(int a){;
+    if(a==0) return ;
+    cout<<a << " ";
+    ntoone(a-1) ;
 }
 int main(){
-    print(5);
+    int n;
+    cout<<" enter the Number : ";
+    cin>>n;
+    ntoone(n);
 }
