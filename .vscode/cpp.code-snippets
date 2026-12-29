@@ -1,0 +1,16 @@
+{
+    "C++ boilerplate": {
+        "scope": "cpp",
+        "prefix": "cpp",
+        "body": [
+            "#include <iostream>",
+            "using namespace std;",
+            "",
+            "int main() {",
+            "\t$0",
+            "    return 0;",
+            "}"
+        ],
+        "description": "Insert a basic C++ program"
+    }
+}
