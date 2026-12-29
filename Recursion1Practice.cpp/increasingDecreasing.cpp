@@ -23,9 +23,6 @@ void printSequence(int n){
     printIncreaseOrder(1,n);
     printDecreaseOrder(n-1);
 }
-
-
-
 int main(){
     int n;
     cout<<"Enter a number :";
